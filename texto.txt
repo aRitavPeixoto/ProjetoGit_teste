@@ -2,3 +2,5 @@ Esta é a primeira linha do meu projeto
 Esta é a segunda linha de código (função)
 
 Esta é mais uma alteração
+
+Mais uma alteração
